@@ -1,0 +1,93 @@
+# The Witch — Privacy Policy
+
+**Last updated:** December 14, 2026
+
+## 1. Introduction
+
+The Witch ("the Bot", "we", "our" or "us") is a Discord application designed to provide server moderation, administration, logging and security features.
+
+This Privacy Policy explains what information The Witch may collect, how it is used, and how users can request its deletion.
+
+By using The Witch, you acknowledge this Privacy Policy.
+
+## 2. Information We Collect
+
+Depending on the features enabled by a Discord server administrator, The Witch may collect and process the following information:
+
+- **User Information:** Discord user IDs, usernames, display names and server-related information.
+- **Message Information:** Message content, message IDs, authors, timestamps and channel information when message logging is enabled.
+- **Server Information:** Server IDs, server names, channel IDs, channel names and server configuration.
+- **Role Information:** Role IDs, role names, role assignments and role changes.
+- **Moderation Information:** Ban, kick, mute, timeout and other moderation records, including the responsible moderator and reason when available.
+- **Message Deletion Logs:** Information about deleted messages, including their content and attachment references or media where supported by the enabled logging features.
+
+The Bot does not intentionally collect passwords or Discord account credentials.
+
+## 3. How We Use Information
+
+Collected information is used exclusively to provide and maintain the Bot's functionality, including:
+
+- Server moderation and administration.
+- Recording moderation actions.
+- Tracking message, channel and role changes.
+- Maintaining server activity logs.
+- Helping server administrators investigate incidents.
+- Preventing abuse and unauthorized use of the Bot.
+- Troubleshooting and improving the Bot.
+
+## 4. Data Storage and Retention
+
+Information may be stored in databases, configuration files or log files, depending on the Bot's implementation.
+
+Data is retained for as long as necessary to provide the Bot's functionality or until it is deleted by an authorized administrator or following a valid deletion request.
+
+Actual retention periods may depend on the server configuration and the storage system used by the Bot.
+
+## 5. Data Sharing
+
+We do not sell, rent or trade personal information.
+
+Information is not shared with unrelated third parties for advertising or marketing purposes.
+
+Information may be accessible to authorized server administrators and moderators through the Bot's logging features.
+
+Technical hosting or infrastructure providers may process information when necessary to operate the Bot.
+
+## 6. Data Security
+
+We take reasonable measures to protect stored information against unauthorized access, alteration, disclosure or destruction.
+
+However, no online service or storage system can guarantee absolute security.
+
+## 7. Data Deletion Requests
+
+Users may request the deletion of information associated with their Discord account.
+
+Server owners or authorized administrators may also request the deletion of server-related data.
+
+To submit a request, contact the Bot developer using the contact information provided below.
+
+Some information may remain temporarily in backups or be retained where legally required.
+
+## 8. Third-Party Services
+
+The Witch operates through the Discord platform and uses Discord's API.
+
+Your use of Discord is also subject to Discord's own Privacy Policy:
+
+https://discord.com/privacy
+
+We are not responsible for Discord's independent data processing practices.
+
+## 9. Changes to This Policy
+
+This Privacy Policy may be updated as The Witch develops and introduces new features.
+
+Any changes will be reflected in the updated version of this document.
+
+## 10. Contact Information
+
+For questions, privacy concerns or data deletion requests, contact the developer:
+
+**Application:** The Witch  
+**Developer Contact:** [YOUR DISCORD USERNAME OR CONTACT EMAIL]
